@@ -1,0 +1,170 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family:sans-serif;
+}
+section{
+    width: 100%;
+    height: 550px;
+    /* background-color: red; */
+}
+header{
+    width: 100%;
+    height: 60px;
+    /* background-color: dodgerblue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* gap: 50px; */
+    padding: 20px;
+}
+.nav__links{
+    align-items: center;
+    display:flex;
+    gap: 50px;
+}
+.nav__links-link{
+    color: black;
+}
+.ii{
+    gap: 40px;
+    display: flex;
+}
+.ii i{
+    padding-top: 10px;
+    font-size: 20px;
+}
+.ii button{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #09A66D;
+}
+section h1{
+    text-align: center;
+}
+section p{
+    font-size: 14px;
+    text-align: center;
+}
+.main{
+    width: 100%;
+    height: 500px;
+    background-color: #09A66D0D;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+.main__title h2{
+    font-size: 40px;
+    /* text-align: center; */
+}
+.main__title p{
+    /* text-align: center; */
+    font-size: 14px;
+    padding:10px 0px;
+}
+.main button{
+    padding: 5px 25px;
+    border-radius: 8px;
+    border: none;
+    background-color: #09A66D;
+    color: #fff;
+}
+.aside{
+    width: 100%;
+    height: 500px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px;
+}
+.aside h1{
+    padding: 10px 0px;
+}
+.aside p{
+    padding: 20px 0px;
+    font-size: 14px;
+}
+.aside h3{
+    padding: 10px 0px;
+}
+.aside i{
+    font-size: 18px;
+    color: gold;
+}
+.app{
+    width: 100%;
+    height: 500px;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    /* text-align: center; */
+    gap: 100px;
+}
+.app__img img{
+    width: 280px;
+    height: 500px;
+    border-radius: 30px;
+    border: 5px solid;
+}
+.app__title button{
+    padding: 10px 20px;
+    border: none;
+    margin-bottom: 30px;
+    background-color: #e7fbf3f9;
+    border-radius: 18px;
+}
+.app__title h1{
+    font-size: 40px;
+    padding: 15px 0;
+}
+.app__title p{
+    font-size: 14px;
+    padding: 15px 0;
+}
+.app__title img{
+    width: 300px;
+    padding-top: 10px;
+}
+footer{
+    width: 100%;
+    height: 300px;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+footer .logo{
+    width: 350px;
+    height: 300px;
+    padding: 45px;
+}
+footer .logo img{
+    padding: 10px 0;
+}
+footer .logo p{
+    font-size: 14px;
+}
+footer .navi h1{
+    padding-bottom: 15px;
+}
+footer .navi a{
+    color: black;
+}
+footer .contact h1{
+    padding-bottom: 15px;
+}
+footer .contact i{
+    font-size: 25px;
+    padding: 10px 0;
+}
